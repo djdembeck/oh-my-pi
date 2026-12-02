@@ -1703,6 +1703,9 @@ async def test_handle_review_verdict_resolves_via_review_summary(db, settings, m
     assert payload["line"] is None
 
 
+# ---------- review_pr commit-status publication ----------
+
+
 @pytest.fixture
 def tracker() -> pr_status.StatusTracker:
     # Fresh per-app tracker per test: the review_pr calls below pass it
