@@ -1,0 +1,8 @@
+{
+  "djdembeck/robomp-double-reply": "f254884c7eb48eaa8f11a431c63d749f6be1d063",
+  "feat/forgejo-platform-support": "80b6c45b0c97a7089cdda35316601cbd1a3aeef7",
+  "feat/robomp-pr-review-skip-bots": "7e003e6070dafe9d733ec625279ec0d2336389f8",
+  "feat/robomp-pr-review-status-checks": "7d99d83e62cebc251837b07d095c40667d12d392",
+  "fix/robomp-event-history-limit": "d604ec00cd2d66a0e181d606b5f502573e503862",
+  "fix/robomp-reviewer-bot-rate-limit": "d937edd9617a5af470414047c7302f1e101f70c6"
+}
